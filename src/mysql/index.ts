@@ -1,9 +1,9 @@
-import express from 'express';
-import cors from 'cors';
+import express from "express";
+import cors from "cors";
 
-import asideDataRouter from './router/asideData';
-import loginRouter from './router/login';
-import userMsgRouter from './router/employeeList';
+import asideDataRouter from "./router/asideData";
+import loginRouter from "./router/login";
+import userMsgRouter from "./router/employeeList";
 
 const app = express();
 const PORT = 3000;
